@@ -1,9 +1,3 @@
-# FairyChat Commands & Permissions
-
-This page provides detailed information on the commands and permissions associated with FairyChat, a next-generation chat plugin for managing your server's chat. Understanding these commands and permissions will allow you to effectively manage your server's chat and provide a seamless chatting experience for your server users.
-
-## List of Commands & Permissions
-
 Here are the key commands and their respective permissions:
 
 - **/broadcast `<message>`**: This command allows you to broadcast a message to all servers. 
