@@ -1,5 +1,3 @@
-# Configuration
-
 To configure FairyChat, you'll need to modify the `config.yml` file located in the FairyChat plugin directory. The configuration file uses the YAML format, which is a human-readable data serialization standard. Below is a breakdown of the configuration options:
 
 ### Redis Credentials
