@@ -22,6 +22,12 @@ For this example, it would be required to have the [Player Expansion](https://gi
 
 Remember to refer to the MiniPlaceholders wiki for the exact syntax and list of available placeholders.
 
+# PlaceholderAPI
+
+If you want to use placeholders from PlaceholderAPI, you have to install the [PlaceholderAPI Expansion](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion).
+
+For further information, visit the link!
+
 ---
 
 _This page was last updated on June 23, 2023._
