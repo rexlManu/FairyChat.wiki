@@ -1,6 +1,6 @@
 To configure FairyChat, you'll need to modify the `config.yml` file located in the FairyChat plugin directory. The configuration file uses the YAML format, which is a human-readable data serialization standard. Below is a breakdown of the configuration options:
 
-### Redis Credentials
+# Redis Credentials
 
 Redis is an open-source in-memory data structure store used for implementing NoSQL key-value databases. In the context of FairyChat, Redis is used for communicating between servers.
 
