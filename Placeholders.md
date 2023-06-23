@@ -1,20 +1,18 @@
-# FairyChat Placeholders
-
 This page provides information about the placeholders used in FairyChat, a next-generation chat plugin for managing your server's chat. Placeholders are a key component of FairyChat, as they provide dynamic content in your chat, making it more interactive and engaging for your server users.
 
-## About Placeholders
+# About Placeholders
 
 Placeholders are special strings that get replaced with some dynamic content when the chat is being processed. For example, a placeholder might be used to display a player's name, their current rank, or any other player-specific or context-specific information.
 
 In FairyChat, all chat formats are compatible with MiniMessage and MiniPlaceholders, making the customization process easier than ever. This allows for a high degree of flexibility and personalization in how your server's chat looks and behaves.
 
-## List of Placeholders
+# List of Placeholders
 
 FairyChat supports a variety of placeholders for providing dynamic content in your chat. For a list of all available placeholders, you are advised to refer to the MiniPlaceholders wiki. This is because FairyChat utilizes MiniPlaceholders, a separate plugin that provides a host of placeholders for use in chat and other areas.
 
 Here is the link to the [MiniPlaceholders wiki](https://github.com/PlaceholderAPI/MiniPlaceholders/wiki).
 
-## Using Placeholders
+# Using Placeholders
 
 To use a placeholder in FairyChat, simply include the placeholder string in the chat format where you want the dynamic content to appear. The placeholder string will be replaced with the relevant content when the chat message is processed.
 
