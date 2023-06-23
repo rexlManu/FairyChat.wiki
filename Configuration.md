@@ -1,5 +1,14 @@
 To configure FairyChat, you'll need to modify the `config.yml` file located in the FairyChat plugin directory. The configuration file uses the YAML format, which is a human-readable data serialization standard. Below is a breakdown of the configuration options:
 
+# Plugin Updates
+
+FairyChat can automatically check for updates.
+
+```yml
+checkForUpdates: true
+```
+- `checkForUpdates`: If set to true, FairyChat will automatically check for and notify you of any available updates.
+
 # Redis Credentials
 
 Redis is an open-source in-memory data structure store used for implementing NoSQL key-value databases. In the context of FairyChat, Redis is used for communicating between servers.
@@ -17,15 +26,24 @@ redisCredentials:
 
 If your Redis server requires a username and password for authentication, you can include these in the URL. The format is `redis://username:password@localhost:6379`. Replace `username` and `password` with your Redis server's actual username and password.
 
-### Special characters in passwords
+## Database Configuration
 
-Certainly! When using special characters in your Redis password (or username), you must URL encode these characters to ensure that they are correctly interpreted by your Redis client. URL encoding replaces unsafe ASCII characters with a "%" followed by two hexadecimal digits that represent the ASCII code of the character.
+You can choose between MySQL and SQLite for your database. 
 
-For example, if your Redis password is `passw@rd$`, the URL encoded version would be `passw%40rd%24`.
+```yml
+database:
+  mysql: false
+  url: jdbc:mysql://localhost:3306/fairychat?autoReconnect=true&useSSL=false
+  username: root
+  password: ''
+  playerIgnoreTable: player_ignores
+```
 
-Here's how you can URL encode your Redis password:
-
-- **Online tools**: There are many online URL encoding tools available. You simply input your string and the tool will output the URL encoded version. Some popular tools include [urlencoder.org](https://www.urlencoder.org/) and [url-encode-decode.com](https://www.url-encode-decode.com/).
+- `mysql`: Specifies whether MySQL should be enabled. If disabled, SQLite will be used.
+- `url`: The URL to the database, only required if MySQL is enabled.
+- `username`: The username to the database, only required if MySQL is enabled.
+- `password`: The password to the database, only required if MySQL is enabled.
+- `playerIgnoreTable`: The name of the table used to store player ignore data.
 
 # Chat Format
 
@@ -57,7 +75,9 @@ privateMessaging:
   format:
     <dark_gray>[<#5E548E>PM</#5E548E>] <gray><sender_name></gray> → <#9F86C0><recipient_name></#9F86C0>
     »<dark_gray> <gray><message></gray>
-  recipientExpirationSeconds: 90
+ 
+
+ recipientExpirationSeconds: 90
   aliases:
     reply:
       - r
@@ -72,6 +92,44 @@ privateMessaging:
 - `format`: The format used for private messages, written in MiniMessage format.
 - `recipientExpirationSeconds`: The duration (in seconds) until a recipient can no longer respond to a private message.
 - `aliases`: Alternative commands that can be used for `reply` and `pm`.
+
+# Display Chat in Console
+
+This option lets you decide if player chat messages should be displayed in the console when sent via Redis.
+
+```yml
+displayChatInConsole: true
+```
+
+- `displayChatInConsole`: If true, player chat messages will be displayed in the console when sent via Redis.
+
+# Broadcast Messages
+
+This section allows you to configure the format for broadcast messages.
+
+```yml
+broadcast:
+  format: <dark_gray>[<gradient:#BE95C4:#9F86C0:#5E548E>Broadcast</gradient>]</dark_gray>
+    <gray><message></gray>
+```
+
+- `format`: The format used for broadcast messages, written in MiniMessage format.
+
+# Plugin's Messages
+
+Customize the plugin's default messages.
+
+```yml
+messages:
+  youCantMessageYourself: <red>Sorry, you can't message yourself.</red>
+  youDidntMessageAnyone: <red>No recent messages received from anyone.</red>
+  youCantMessageThisPlayer: <red>Sorry, you can't message this player.</red>
+  youCantIgnoreYourself: <red>Sorry, you can't ignore yourself.</red>
+  youUnignoredUser: <gray>You can receive messages from <#5E548E><name></#5E548E> again.</gray>
+  youIgnoredUser: <gray>You will no longer receive messages from <#5E548E><name></#5E548E>.</gray>
+```
+
+Each key represents a specific message sent by the plugin. You can customize these messages as per your needs. 
 
 ---
 
