@@ -2,7 +2,7 @@
 
 Welcome to the home page of the FairyChat Wiki! FairyChat is a next-generation chat plugin for managing your server's chat. This wiki aims to provide you with all the information you need to understand, install, configure, and use FairyChat to its full potential.
 
-## About FairyChat
+# About FairyChat
 
 FairyChat is the future of chat management for your server, providing a range of features to create a seamless chatting experience for your server users. Whether you wish to customize chat formats, send messages across multiple servers, or provide private messaging capabilities to your users, FairyChat has you covered.
 
