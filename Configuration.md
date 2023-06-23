@@ -13,11 +13,11 @@ redisCredentials:
 - `enabled`: Specifies whether Redis support should be enabled. When enabled, chat messages, broadcasts, and private messages will be handled over Redis.
 - `url`: The URL of your Redis server.
 
-#### Setting Redis Username and Password
+## Setting Redis Username and Password
 
 If your Redis server requires a username and password for authentication, you can include these in the URL. The format is `redis://username:password@localhost:6379`. Replace `username` and `password` with your Redis server's actual username and password.
 
-##### Special characters in passwords
+### Special characters in passwords
 
 Certainly! When using special characters in your Redis password (or username), you must URL encode these characters to ensure that they are correctly interpreted by your Redis client. URL encoding replaces unsafe ASCII characters with a "%" followed by two hexadecimal digits that represent the ASCII code of the character.
 
@@ -27,7 +27,7 @@ Here's how you can URL encode your Redis password:
 
 - **Online tools**: There are many online URL encoding tools available. You simply input your string and the tool will output the URL encoded version. Some popular tools include [urlencoder.org](https://www.urlencoder.org/) and [url-encode-decode.com](https://www.url-encode-decode.com/).
 
-### Chat Format
+# Chat Format
 
 The chat format determines how chat messages will appear in the chat window.
 
@@ -37,7 +37,7 @@ chatFormat: <#5E548E><player_name></#5E548E> <dark_gray>»</dark_gray> <gray><me
 
 The `chatFormat` value is written in the MiniMessage format, which allows for rich text formatting in Minecraft. It uses placeholders (like `<player_name>` and `<message>`) that get replaced with dynamic content when the chat is being processed. For a list of all available placeholders, refer to the [MiniPlaceholders wiki](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki).
 
-### Group Formats
+# Group Formats
 
 Group formats allow you to define different chat formats based on the player's group. This is especially useful for distinguishing between different ranks or roles on your server.
 
@@ -48,7 +48,7 @@ groupFormats:
 
 In the above example, players in the "admin" group will have their chat messages displayed in a different format. The format is also written in MiniMessage format and supports the same placeholders as the `chatFormat`.
 
-### Private Messaging
+# Private Messaging
 
 This section allows you to configure the private messaging feature of FairyChat.
 
