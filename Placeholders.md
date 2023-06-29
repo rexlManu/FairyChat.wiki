@@ -23,6 +23,17 @@ For this example, it would be required to have the [Player Expansion](https://gi
 Remember to refer to the MiniPlaceholders wiki for the exact syntax and list of available placeholders.
 
 # PlaceholderAPI
+## Option using first party tag
+
+If you wish to use a placeholder api placeholder, you just have to use the `papi` tag with its argument the name of the placeholder.
+
+Example:
+```
+<papi:player_displayname>
+```
+
+## Option using Expansion
+This expansion currently doesn't support all legacy formats.
 
 If you want to use placeholders from PlaceholderAPI, you have to install the [PlaceholderAPI Expansion](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion).
 
